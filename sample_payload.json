@@ -1,0 +1,30 @@
+{
+  "jira_key": "QA-123",
+  "trigger": {
+    "repo": "example/app",
+    "branch": "feature/new-customer-screen",
+    "commit_sha": "abc1234def5678",
+    "commit_url": "https://github.com/example/app/commit/abc1234def5678",
+    "pr_url": "https://github.com/example/app/pull/42"
+  },
+  "commit_diff": "Added new customer onboarding UI form with validation and API call to save profile.",
+  "figma_link": "https://www.figma.com/file/example123/new-customer-screen",
+  "jira_story_override": {
+    "summary": "As a user I can create a new customer profile",
+    "description": "New onboarding screen for entering customer details",
+    "acceptance_criteria": [
+      "User can open the Create Customer screen from the navigation menu.",
+      "User can submit valid profile details and see a success confirmation.",
+      "User sees validation messages when required fields are missing."
+    ]
+  },
+  "figma_story_override": {
+    "link": "https://www.figma.com/file/example123/new-customer-screen",
+    "notes": "Primary CTA at bottom right, error states in red outlines",
+    "screens": [
+      "Create Customer - Empty State",
+      "Create Customer - Validation Error",
+      "Create Customer - Success"
+    ]
+  }
+}

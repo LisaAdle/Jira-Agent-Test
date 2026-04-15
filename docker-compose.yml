@@ -1,0 +1,10 @@
+services:
+  agent1:
+    build: .
+    container_name: agent1-requirements
+    ports:
+      - "8080:8080"
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
